@@ -1,0 +1,460 @@
+{
+  "id": "financial-campaign",
+  "version": 1,
+  "status": "published",
+  "delivery_label": "金融用户经营 · 固定合成案例",
+  "stale_claims": false,
+  "spec": {
+    "title": "高潜新客首购经营周报",
+    "chart": "bar",
+    "metric": "roi",
+    "claim_ids": [
+      "sample-goal-check",
+      "sample-sms-check"
+    ],
+    "intro_html": "<p>核对活动前7天预算、渠道ROI、外呼接通与短信漏斗。</p>"
+  },
+  "query": {
+    "view": "goal",
+    "group_by": [
+      "channel"
+    ],
+    "filters": {
+      "start_day": 1,
+      "end_day": 7,
+      "channel": []
+    }
+  },
+  "data": {
+    "scenario": "financial_campaign",
+    "view_title": "首购与预算诊断",
+    "fields": [
+      "targeted",
+      "first_orders",
+      "conversion_rate",
+      "cost",
+      "value",
+      "roi"
+    ],
+    "labels": {
+      "targeted": "圈选新客",
+      "reached": "接通或送达",
+      "engaged": "意向或点击",
+      "first_orders": "首购人数",
+      "conversion_rate": "首购转化率",
+      "reach_rate": "接通或送达率",
+      "cost": "触达支出（元）",
+      "value": "归因收益（元）",
+      "roi": "ROI",
+      "people": "人数"
+    },
+    "rows": [
+      {
+        "channel": "AI外呼",
+        "targeted": 11760,
+        "reached": 5817,
+        "engaged": 1568,
+        "first_orders": 373,
+        "cost": 70560,
+        "value": 145470,
+        "roi": 2.0616496598639458,
+        "conversion_rate": 0.031717687074829935,
+        "reach_rate": 0.49464285714285716
+      },
+      {
+        "channel": "短信",
+        "targeted": 19460,
+        "reached": 18289,
+        "engaged": 2009,
+        "first_orders": 378,
+        "cost": 38920,
+        "value": 147420,
+        "roi": 3.787769784172662,
+        "conversion_rate": 0.019424460431654675,
+        "reach_rate": 0.939825282631038
+      }
+    ],
+    "totals": {
+      "targeted": 31220,
+      "reached": 24106,
+      "engaged": 3577,
+      "first_orders": 751,
+      "cost": 109480,
+      "value": 292890,
+      "roi": 2.6752831567409574,
+      "conversion_rate": 0.024055092889173606,
+      "reach_rate": 0.7721332479180013
+    },
+    "empty": false,
+    "query": {
+      "view": "goal",
+      "group_by": [
+        "channel"
+      ],
+      "filters": {
+        "start_day": 1,
+        "end_day": 7,
+        "channel": []
+      }
+    },
+    "limitations": [
+      "金融营销合成数据，活动计划30天，已观测第1至7天。",
+      "演示口径：ROI = 首购归因收益 / 触达支出。各渠道的人群互斥，观察性比较不能证明增量效果。"
+    ],
+    "dataset_id": "82966c7be0108542ea4f26ad827e86b1e5e796fad357f2af307523a3d70b6a2a",
+    "metric_version": "campaign-1",
+    "budget": 1200000,
+    "roi_floor": 2.8
+  },
+  "claims": [
+    {
+      "id": "sample-goal-check",
+      "text": "前7天累计支出 109,480 元，归因收益 292,890 元，ROI 为 2.68，与 2.8 护栏对照。",
+      "evidence_ids": [
+        "sample-goal"
+      ],
+      "limitation": "仅覆盖活动前7天，30天目标尚未到期。"
+    },
+    {
+      "id": "sample-sms-check",
+      "text": "短信渠道共有 378 人完成首购，可展开证据核对发送、送达和点击人数。",
+      "evidence_ids": [
+        "sample-sms"
+      ],
+      "limitation": "不同渠道的触达人群存在差异，不能据此推断投放增量。"
+    }
+  ],
+  "evidence": [
+    {
+      "id": "sample-goal",
+      "query": {
+        "view": "goal",
+        "group_by": [
+          "channel"
+        ],
+        "filters": {
+          "start_day": 1,
+          "end_day": 7,
+          "channel": []
+        }
+      },
+      "result": {
+        "scenario": "financial_campaign",
+        "view_title": "首购与预算诊断",
+        "fields": [
+          "targeted",
+          "first_orders",
+          "conversion_rate",
+          "cost",
+          "value",
+          "roi"
+        ],
+        "labels": {
+          "targeted": "圈选新客",
+          "reached": "接通或送达",
+          "engaged": "意向或点击",
+          "first_orders": "首购人数",
+          "conversion_rate": "首购转化率",
+          "reach_rate": "接通或送达率",
+          "cost": "触达支出（元）",
+          "value": "归因收益（元）",
+          "roi": "ROI",
+          "people": "人数"
+        },
+        "rows": [
+          {
+            "channel": "AI外呼",
+            "targeted": 11760,
+            "reached": 5817,
+            "engaged": 1568,
+            "first_orders": 373,
+            "cost": 70560,
+            "value": 145470,
+            "roi": 2.0616496598639458,
+            "conversion_rate": 0.031717687074829935,
+            "reach_rate": 0.49464285714285716
+          },
+          {
+            "channel": "短信",
+            "targeted": 19460,
+            "reached": 18289,
+            "engaged": 2009,
+            "first_orders": 378,
+            "cost": 38920,
+            "value": 147420,
+            "roi": 3.787769784172662,
+            "conversion_rate": 0.019424460431654675,
+            "reach_rate": 0.939825282631038
+          }
+        ],
+        "totals": {
+          "targeted": 31220,
+          "reached": 24106,
+          "engaged": 3577,
+          "first_orders": 751,
+          "cost": 109480,
+          "value": 292890,
+          "roi": 2.6752831567409574,
+          "conversion_rate": 0.024055092889173606,
+          "reach_rate": 0.7721332479180013
+        },
+        "empty": false,
+        "query": {
+          "view": "goal",
+          "group_by": [
+            "channel"
+          ],
+          "filters": {
+            "start_day": 1,
+            "end_day": 7,
+            "channel": []
+          }
+        },
+        "limitations": [
+          "金融营销合成数据，活动计划30天，已观测第1至7天。",
+          "演示口径：ROI = 首购归因收益 / 触达支出。各渠道的人群互斥，观察性比较不能证明增量效果。"
+        ],
+        "dataset_id": "82966c7be0108542ea4f26ad827e86b1e5e796fad357f2af307523a3d70b6a2a",
+        "metric_version": "campaign-1",
+        "budget": 1200000,
+        "roi_floor": 2.8
+      }
+    },
+    {
+      "id": "sample-call",
+      "query": {
+        "view": "call",
+        "group_by": [
+          "day"
+        ],
+        "filters": {
+          "start_day": 1,
+          "end_day": 7,
+          "channel": []
+        }
+      },
+      "result": {
+        "scenario": "financial_campaign",
+        "view_title": "AI 外呼接通表现",
+        "fields": [
+          "targeted",
+          "reached",
+          "reach_rate",
+          "engaged",
+          "first_orders"
+        ],
+        "labels": {
+          "targeted": "外呼人数",
+          "reached": "接通人数",
+          "engaged": "意向人数",
+          "first_orders": "首购人数",
+          "conversion_rate": "首购转化率",
+          "reach_rate": "外呼接通率",
+          "cost": "触达支出（元）",
+          "value": "归因收益（元）",
+          "roi": "ROI",
+          "people": "人数"
+        },
+        "rows": [
+          {
+            "day": 1,
+            "targeted": 1620,
+            "reached": 972,
+            "engaged": 262,
+            "first_orders": 62,
+            "cost": 9720,
+            "value": 24180,
+            "roi": 2.4876543209876543,
+            "conversion_rate": 0.03827160493827161,
+            "reach_rate": 0.6
+          },
+          {
+            "day": 2,
+            "targeted": 1640,
+            "reached": 984,
+            "engaged": 265,
+            "first_orders": 63,
+            "cost": 9840,
+            "value": 24570,
+            "roi": 2.4969512195121952,
+            "conversion_rate": 0.03841463414634146,
+            "reach_rate": 0.6
+          },
+          {
+            "day": 3,
+            "targeted": 1660,
+            "reached": 996,
+            "engaged": 268,
+            "first_orders": 64,
+            "cost": 9960,
+            "value": 24960,
+            "roi": 2.5060240963855422,
+            "conversion_rate": 0.03855421686746988,
+            "reach_rate": 0.6
+          },
+          {
+            "day": 4,
+            "targeted": 1680,
+            "reached": 1008,
+            "engaged": 272,
+            "first_orders": 65,
+            "cost": 10080,
+            "value": 25350,
+            "roi": 2.5148809523809526,
+            "conversion_rate": 0.03869047619047619,
+            "reach_rate": 0.6
+          },
+          {
+            "day": 5,
+            "targeted": 1700,
+            "reached": 612,
+            "engaged": 165,
+            "first_orders": 39,
+            "cost": 10200,
+            "value": 15210,
+            "roi": 1.4911764705882353,
+            "conversion_rate": 0.022941176470588236,
+            "reach_rate": 0.36
+          },
+          {
+            "day": 6,
+            "targeted": 1720,
+            "reached": 619,
+            "engaged": 167,
+            "first_orders": 40,
+            "cost": 10320,
+            "value": 15600,
+            "roi": 1.5116279069767442,
+            "conversion_rate": 0.023255813953488372,
+            "reach_rate": 0.3598837209302326
+          },
+          {
+            "day": 7,
+            "targeted": 1740,
+            "reached": 626,
+            "engaged": 169,
+            "first_orders": 40,
+            "cost": 10440,
+            "value": 15600,
+            "roi": 1.4942528735632183,
+            "conversion_rate": 0.022988505747126436,
+            "reach_rate": 0.35977011494252875
+          }
+        ],
+        "totals": {
+          "targeted": 11760,
+          "reached": 5817,
+          "engaged": 1568,
+          "first_orders": 373,
+          "cost": 70560,
+          "value": 145470,
+          "roi": 2.0616496598639458,
+          "conversion_rate": 0.031717687074829935,
+          "reach_rate": 0.49464285714285716
+        },
+        "empty": false,
+        "query": {
+          "view": "call",
+          "group_by": [
+            "day"
+          ],
+          "filters": {
+            "start_day": 1,
+            "end_day": 7,
+            "channel": []
+          }
+        },
+        "limitations": [
+          "金融营销合成数据，活动计划30天，已观测第1至7天。",
+          "演示口径：ROI = 首购归因收益 / 触达支出。各渠道的人群互斥，观察性比较不能证明增量效果。"
+        ],
+        "dataset_id": "82966c7be0108542ea4f26ad827e86b1e5e796fad357f2af307523a3d70b6a2a",
+        "metric_version": "campaign-1",
+        "budget": 1200000,
+        "roi_floor": 2.8
+      }
+    },
+    {
+      "id": "sample-sms",
+      "query": {
+        "view": "sms",
+        "group_by": [
+          "stage"
+        ],
+        "filters": {
+          "start_day": 1,
+          "end_day": 7,
+          "channel": []
+        }
+      },
+      "result": {
+        "scenario": "financial_campaign",
+        "view_title": "短信转化漏斗",
+        "fields": [
+          "people"
+        ],
+        "labels": {
+          "targeted": "发送人数",
+          "reached": "送达人数",
+          "engaged": "点击人数",
+          "first_orders": "首购人数",
+          "conversion_rate": "首购转化率",
+          "reach_rate": "接通或送达率",
+          "cost": "触达支出（元）",
+          "value": "归因收益（元）",
+          "roi": "ROI",
+          "people": "人数"
+        },
+        "rows": [
+          {
+            "stage": "发送人数",
+            "people": 19460
+          },
+          {
+            "stage": "送达人数",
+            "people": 18289
+          },
+          {
+            "stage": "点击人数",
+            "people": 2009
+          },
+          {
+            "stage": "首购人数",
+            "people": 378
+          }
+        ],
+        "totals": {
+          "targeted": 19460,
+          "reached": 18289,
+          "engaged": 2009,
+          "first_orders": 378,
+          "cost": 38920,
+          "value": 147420,
+          "roi": 3.787769784172662,
+          "conversion_rate": 0.019424460431654675,
+          "reach_rate": 0.939825282631038
+        },
+        "empty": false,
+        "query": {
+          "view": "sms",
+          "group_by": [
+            "stage"
+          ],
+          "filters": {
+            "start_day": 1,
+            "end_day": 7,
+            "channel": []
+          }
+        },
+        "limitations": [
+          "金融营销合成数据，活动计划30天，已观测第1至7天。",
+          "演示口径：ROI = 首购归因收益 / 触达支出。各渠道的人群互斥，观察性比较不能证明增量效果。"
+        ],
+        "dataset_id": "82966c7be0108542ea4f26ad827e86b1e5e796fad357f2af307523a3d70b6a2a",
+        "metric_version": "campaign-1",
+        "budget": 1200000,
+        "roi_floor": 2.8
+      }
+    }
+  ]
+}
