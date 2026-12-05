@@ -1,0 +1,55 @@
+<svg viewBox="0 0 680 404" width="680" height="404" xmlns="http://www.w3.org/2000/svg" style="font-family:-apple-system,BlinkMacSystemFont,'Segoe UI','Noto Sans','PingFang SC',sans-serif;background:#FBFBFB">
+<title>报表取数请求路径图</title>
+<desc>浏览器只发送业务参数到同源代理，代理依次完成路径白名单、身份与凭据补全、双认证回退、账号范围覆写四项校验后转发至 URD 接口，数据返回浏览器渲染。</desc>
+<defs>
+<marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+<path d="M2 1L8 5L2 9" fill="none" stroke="context-stroke" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</marker>
+</defs>
+
+<text x="40" y="26" font-size="14" font-weight="500" fill="#1A1E2B">报表取数请求路径</text>
+<text x="640" y="26" font-size="10.5" fill="#8B8B99" text-anchor="end">一次请求经过的四道关卡</text>
+
+<rect x="40" y="160" width="136" height="64" rx="10" fill="#FFFFFF" stroke="#E2E3EE" stroke-width="0.5"/>
+<text x="108" y="184" text-anchor="middle" font-size="12" font-weight="500" fill="#1A1E2B">浏览器</text>
+<text x="108" y="203" text-anchor="middle" font-size="10.5" fill="#5A5A68">只发业务参数</text>
+
+<path d="M176 192 H196" fill="none" stroke="#A9AEC6" stroke-width="0.5" marker-end="url(#arrow)"/>
+
+<rect x="200" y="52" width="280" height="278" rx="12" fill="#EDEFFE" stroke="#7084E7" stroke-width="1"/>
+<text x="216" y="76" font-size="12" font-weight="500" fill="#1A1E2B">同源代理</text>
+<text x="464" y="76" font-size="10" fill="#4A485F" text-anchor="end">唯一拦截点</text>
+
+<rect x="216" y="92" width="248" height="46" rx="8" fill="#FFFFFF" stroke="#BFCAF5" stroke-width="0.5"/>
+<circle cx="234" cy="115" r="9" fill="#7084E7"/>
+<text x="234" y="118.5" text-anchor="middle" font-size="9.5" font-weight="500" fill="#FFFFFF">1</text>
+<text x="252" y="110" font-size="11.5" font-weight="500" fill="#1A1E2B">路径白名单</text>
+<text x="252" y="126" font-size="10" fill="#5A5A68">只放行三个业务接口</text>
+
+<rect x="216" y="148" width="248" height="46" rx="8" fill="#FFFFFF" stroke="#BFCAF5" stroke-width="0.5"/>
+<circle cx="234" cy="171" r="9" fill="#7084E7"/>
+<text x="234" y="174.5" text-anchor="middle" font-size="9.5" font-weight="500" fill="#FFFFFF">2</text>
+<text x="252" y="166" font-size="11.5" font-weight="500" fill="#1A1E2B">身份与凭据</text>
+<text x="252" y="182" font-size="10" fill="#5A5A68">识别用户，服务端补凭据</text>
+
+<rect x="216" y="204" width="248" height="46" rx="8" fill="#FFFFFF" stroke="#BFCAF5" stroke-width="0.5"/>
+<circle cx="234" cy="227" r="9" fill="#7084E7"/>
+<text x="234" y="230.5" text-anchor="middle" font-size="9.5" font-weight="500" fill="#FFFFFF">3</text>
+<text x="252" y="222" font-size="11.5" font-weight="500" fill="#1A1E2B">双认证回退</text>
+<text x="252" y="238" font-size="10" fill="#5A5A68">Bearer 失败转 Cookie</text>
+
+<rect x="216" y="260" width="248" height="46" rx="8" fill="#FFFFFF" stroke="#BFCAF5" stroke-width="0.5"/>
+<circle cx="234" cy="283" r="9" fill="#7084E7"/>
+<text x="234" y="286.5" text-anchor="middle" font-size="9.5" font-weight="500" fill="#FFFFFF">4</text>
+<text x="252" y="278" font-size="11.5" font-weight="500" fill="#1A1E2B">账号范围覆写</text>
+<text x="252" y="294" font-size="10" fill="#5A5A68">强制改为本人账号</text>
+
+<path d="M480 192 H500" fill="none" stroke="#A9AEC6" stroke-width="0.5" marker-end="url(#arrow)"/>
+
+<rect x="504" y="160" width="136" height="64" rx="10" fill="#FFFFFF" stroke="#E2E3EE" stroke-width="0.5"/>
+<text x="572" y="184" text-anchor="middle" font-size="12" font-weight="500" fill="#1A1E2B">URD 接口</text>
+<text x="572" y="203" text-anchor="middle" font-size="10.5" fill="#5A5A68">按账号返回数据</text>
+
+<path d="M572 224 V376 H108 V228" fill="none" stroke="#7084E7" stroke-width="0.5" stroke-dasharray="3 2" marker-end="url(#arrow)"/>
+<text x="340" y="398" text-anchor="middle" font-size="10.5" fill="#7084E7">数据返回浏览器渲染</text>
+</svg>
