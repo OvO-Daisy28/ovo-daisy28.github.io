@@ -1,4 +1,4 @@
-import{r as a,j as B}from"./index-CiLS8kV9.js";const x=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-__NONCE__'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><style>\r
+import{r as a,j as B}from"./index-CTZ1ymw6.js";const x=`<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'nonce-__NONCE__'; style-src 'unsafe-inline'; img-src data:; connect-src 'none'; base-uri 'none'; form-action 'none'"><style>\r
       html { overflow-x: hidden; overflow-y: auto; scrollbar-gutter: stable; }\r
       body { overflow-wrap: anywhere; }\r
       #chart[data-recipe="table"] { overflow-x: auto; }\r
